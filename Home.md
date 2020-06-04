@@ -69,3 +69,42 @@ SpawnGroup Defaults example
 			</Prefabs>
 		</SpawnGroup>
 ```
+
+Territory example:
+```xml
+		<SpawnGroup>
+		   <Id>
+			  <TypeId>SpawnGroupDefinition</TypeId>
+			  <SubtypeId>(NPC-GVE) Inner Worlds Territory</SubtypeId>
+		   </Id>
+		   <Description>
+
+		   [Modular Encounters Territory]
+		   
+		   [Name:Inner Worlds Territory]
+		   [Type:Static]
+		   [Radius:4000000]
+		   [CoordsX:0]
+		   [CoordsY:0]
+		   [CoordsZ:0]
+		   [AnnounceArriveDepart:true]
+		   [CustomArriveMessage:Returning to inner worlds region.]
+		   [CustomDepartMessage:Approaching deep space. Beware of unknown dangers.]
+
+		   </Description>
+		   <Icon>Textures\GUI\Icons\Fake.dds</Icon>
+		   <Frequency>30.0</Frequency>
+		   <IsPirate>true</IsPirate>
+		   <Prefabs>
+			  <Prefab SubtypeId="GVE-NPC Player Announcer">
+				 <Position>
+					<X>0.0</X>
+					<Y>0.0</Y>
+					<Z>0.0</Z>
+				 </Position>
+				 <BeaconText>Super Gremlin</BeaconText>
+				 <Speed>0</Speed>
+			  </Prefab>
+		   </Prefabs>
+		</SpawnGroup>
+```
