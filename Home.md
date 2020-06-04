@@ -1,6 +1,6 @@
 SpawnGroup Defaults example
 
-`xml
+```xml
 		<SpawnGroup>
 			<Id>
 				<TypeId>SpawnGroupDefinition</TypeId> <!--Do Not Edit-->
@@ -68,4 +68,4 @@ SpawnGroup Defaults example
 				</Prefab>
 			</Prefabs>
 		</SpawnGroup>
-`
+```
