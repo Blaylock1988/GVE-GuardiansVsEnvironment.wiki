@@ -1,6 +1,7 @@
 SpawnGroup Defaults example
 
-`		<SpawnGroup>
+`xml
+		<SpawnGroup>
 			<Id>
 				<TypeId>SpawnGroupDefinition</TypeId> <!--Do Not Edit-->
 				<SubtypeId>(NPC-GVE) Boss Donnager</SubtypeId>
