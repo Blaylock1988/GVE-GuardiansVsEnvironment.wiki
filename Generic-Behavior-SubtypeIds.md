@@ -10,6 +10,7 @@
 |---|---|---|
 |GVE-Generic-Trigger-CallDDSFighters|Call DDS Fighters 1 every 60-120 seconds|Added|
 |GVE-Generic-Trigger-TakeDamage|Upon SPRT Taking Damage: Switch Target, Generic Battle Chatter, Raise rep with GVE+|Added|
+|GVE-Generic-Trigger-SPRTDefeated|NPC Defeated: Trigger warheads, generic SPRT Defeated Chat|Added|
 
 # Chat
 
