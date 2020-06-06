@@ -1,19 +1,19 @@
 # Target Profile
 
-|SubtypeId|Description|
-|---|---|
-|GVE-Generic-TargetProfile-Frigate|Description|
+|SubtypeId|Description|Status|
+|---|---|---|
+|GVE-Generic-TargetProfile-Frigate|Description|Added|
 
 # Trigger Sequence
 
-|SubtypeId|Description|
-|---|---|
-|GVE-Generic-Trigger-CallDDSFighters|Call DDS Fighters 1 every 60-120 seconds|
-|GVE-Generic-Trigger-TakeDamage|Upon SPRT Taking Damage: Switch Target, Generic Battle Chatter, Raise rep with GVE+|
+|SubtypeId|Description|Status|
+|---|---|---|
+|GVE-Generic-Trigger-CallDDSFighters|Call DDS Fighters 1 every 60-120 seconds|Added|
+|GVE-Generic-Trigger-TakeDamage|Upon SPRT Taking Damage: Switch Target, Generic Battle Chatter, Raise rep with GVE+|Added|
 
 # Chat
 
-|SubtypeId|Description|
-|---|---|
-|GVE-Generic-Chat-SPRTBattleChatter|Generic SPRT Battle Chatter|
-|GVE-Generic-Chat-SPRTDefeated|Generic SPRT Defeated Chat|
+|SubtypeId|Description|Status|
+|---|---|---|
+|GVE-Generic-Chat-SPRTBattleChatter|Generic SPRT Battle Chatter|Added|
+|GVE-Generic-Chat-SPRTDefeated|Generic SPRT Defeated Chat|Added|
