@@ -1,3 +1,5 @@
+SpawnGroup SubtypeId naming scheme: (NPC-[MOD]) [Name], ex `(NPC-GVE) Boss Donnager`
+
 SpawnGroup Defaults example
 
 ```xml
