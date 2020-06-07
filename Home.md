@@ -3,7 +3,7 @@ GV+ MES-RivalAI Encounters Mod
 
 https://steamcommunity.com/sharedfiles/filedetails/?id=2075214431
 
-
+[MES/RAI Gist Guide](https://gist.github.com/MeridiusIX/c692cbf9fa617505b6f0939a3f86f3af)
 
 ## Credits:
 
