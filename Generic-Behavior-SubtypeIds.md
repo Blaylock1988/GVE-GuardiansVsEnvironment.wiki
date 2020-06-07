@@ -13,6 +13,7 @@
 |GVE-Generic-Trigger-SPRTTakeDamage|Upon SPRT Taking Damage: Switch Target, Generic Battle Chatter, Raise rep with GVE+|Added|
 |GVE-Generic-Trigger-SPRTDefeated|NPC Defeated: Trigger warheads, generic SPRT Defeated Chat|Added|
 |GVE-Generic-Trigger-SPRTPlayerDistant|Player within 60km, set antenna range 25k, chat w/ range override|Added|
+|GVE-Generic-Trigger-PlayerApproach|Player within 7km, warn player Chat|Added|
 
 # Chat
 
