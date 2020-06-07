@@ -19,7 +19,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=2075214431
 ### Prefabs
 
 [[WDM] Cyclone Fighter Bomber](https://steamcommunity.com/sharedfiles/filedetails/?id=1922631812)
-Permission requested from Author
+Permission Granted by Lt.Starbound
 
 [(ACI) Wildfire Heavy Fighter (HF)](https://steamcommunity.com/sharedfiles/filedetails/?id=953506359)
 Permission requested from Author
