@@ -3,7 +3,8 @@ GV+ MES-RivalAI Encounters Mod
 
 https://steamcommunity.com/sharedfiles/filedetails/?id=2075214431
 
-Credits:
+## Credits:
+
 [[WDM] Cyclone Fighter Bomber](https://steamcommunity.com/sharedfiles/filedetails/?id=1922631812)
 Permission requested
 
