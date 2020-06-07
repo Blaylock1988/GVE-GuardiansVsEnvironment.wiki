@@ -26,3 +26,10 @@ Permission requested from Author
 
 [Reavers (Updated Behavior)](https://steamcommunity.com/sharedfiles/filedetails/?id=525460808)
 Premission Granted by Meridius_IX / Lucas
+
+To be added
+
+[D-29 Eclipse, Vanilla light frigate.](https://steamcommunity.com/sharedfiles/filedetails/?id=1989946459&tscn=1591533661) Permission Granted by TRAV.
+
+[Proteus-Class Utility Vessel](https://steamcommunity.com/sharedfiles/filedetails/?id=2043400976&tscn=1591511183)
+Permission Granted by Adyne
