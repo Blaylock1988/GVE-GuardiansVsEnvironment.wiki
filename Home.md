@@ -33,3 +33,6 @@ To be added
 
 [Proteus-Class Utility Vessel](https://steamcommunity.com/sharedfiles/filedetails/?id=2043400976&tscn=1591511183)
 Permission Granted by Adyne
+
+[T.N.F. Light Assault Drone 'Impaler' Mk.I](https://steamcommunity.com/sharedfiles/filedetails/?id=2108966268)
+Permission Granted by Malmhrid
