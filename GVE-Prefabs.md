@@ -26,3 +26,12 @@
 ## GVE-NPC Reward Drop
 ### Author: Mike Dude
 ![Reward Drop](https://i.imgur.com/9b3iaKI.png)
+
+# Workshop Ships
+## GVE-NPC Wildfire Heavy Fighter
+### Author: 
+![Wildfire Heavy Fighter](https://i.imgur.com/dHXT6UX.png)
+
+## GVE-NPC Cyclone Strike/Fighter
+### Author:
+![Cyclone Fighter](https://i.imgur.com/PyJqTXa.png)
