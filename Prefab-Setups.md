@@ -24,7 +24,10 @@
 If a prefab is to be used with Wave Spawner it must only have 1 Remote Control, and no other controllers including cockpits, seats, control stations etc. This will ensure that the wave spawner logic considers the block defeated when its NPC Remote Control has been compromised.
 
 ### 4. Empty all inventory except for loot
-MES and RAI will fill Uranium and ammunition.
+MES and RAI will fill Uranium and ammunition according to their behaviors.
+
+### 5. Fill tanks and charge batteries.
+MES and RAI are not able to change these states.
 
 
 
