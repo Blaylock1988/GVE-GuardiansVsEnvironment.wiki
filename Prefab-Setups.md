@@ -30,6 +30,10 @@ MES and RAI will fill Uranium and ammunition according to their behaviors.
 ### 5. Fill tanks and charge batteries
 MES and RAI are not able to change these states.
 
-### 6. Check Meridius' guidelines
+### 6. Name the grid before export
+Name grid with name to be used in `<Prefab SubtypeId="GVE-NPC [grid name here]">`
+Use `GVE-NPC` for main mod NPCs
+
+### 7. Check Meridius' guidelines
 [NPC Setup guidelines here](https://gist.github.com/MeridiusIX/eeeec6ad92291a359db8e2e440fa2d3a#npc-grid-setup-guidelines-for-modular-encounters-spawner)
 
