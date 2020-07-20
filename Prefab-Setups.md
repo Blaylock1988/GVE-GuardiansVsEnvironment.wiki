@@ -26,8 +26,9 @@ If a prefab is to be used with Wave Spawner it must only have 1 Remote Control, 
 ### 4. Empty all inventory except for loot
 MES and RAI will fill Uranium and ammunition according to their behaviors.
 
-### 5. Fill tanks and charge batteries.
+### 5. Fill tanks and charge batteries
 MES and RAI are not able to change these states.
 
-
+### 6. Check Meridius' guidelines
+[NPC Setup guidelines here](https://gist.github.com/MeridiusIX/eeeec6ad92291a359db8e2e440fa2d3a#npc-grid-setup-guidelines-for-modular-encounters-spawner)
 
