@@ -1,4 +1,4 @@
-All prefabs must contain the following:
+*All prefabs must contain the following:*
 |Block|Name|Settings|
 |-----|----|----|
 |Antenna|NPC Antenna|Range: 15000m, Enable Broadcasting ✅, Show ship name 🟥|
@@ -7,7 +7,7 @@ All prefabs must contain the following:
 
 If a prefab is to be used with Wave Spawner it must only have 1 Remote Control, and no other controllers
 
-Disable:
+*Disable:*
 * All Beacons
 * Extra Antennas
 * Laser Antennas
@@ -18,8 +18,10 @@ Disable:
 * Medical Rooms
 * Survival Kits
 
-Remove/Replace:
+*Remove/Replace:*
 * Large Reactors
 * Jump Drives
+
+*Empty All Inventory*
 
 Follow Guidelines found on Meridius's GIST NPC Setup: https://gist.github.com/MeridiusIX/eeeec6ad92291a359db8e2e440fa2d3a#npc-grid-setup-guidelines-for-modular-encounters-spawner
