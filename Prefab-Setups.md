@@ -1,9 +1,9 @@
 All prefabs must contain the following:
 |Block|Name|Settings|
 |-----|----|----|
-|Antenna|NPC Antenna|Range:15000m, Enable Broadcasting ✅, Show ship name 🟥|
+|Antenna|NPC Antenna|Range: 15000m, Enable Broadcasting ✅, Show ship name 🟥|
 |Remote Control|NPC Remote Control|
-|Beacon|NPC Beacon|
+|Beacon|NPC Beacon| Toggle block `Off`|
 
 If a prefab is to be used with Wave Spawner it must only have 1 Remote Control, and no other controllers
 
