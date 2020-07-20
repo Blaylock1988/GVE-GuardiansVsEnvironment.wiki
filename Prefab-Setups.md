@@ -8,9 +8,13 @@ All prefabs must contain the following:
 If a prefab is to be used with Wave Spawner it must only have 1 Remote Control, and no other controllers
 
 Disable:
+* All Beacons
+* Extra Antennas
+* Laser Antennas
 * Screens/LCDs
 * Programmable blocks (except DDS)
 * Jump Drives
+* Warheads
 
 Remove/Replace:
 * Large Reactors
