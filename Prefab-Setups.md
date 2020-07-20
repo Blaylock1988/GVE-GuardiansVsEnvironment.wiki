@@ -15,6 +15,8 @@ Disable:
 * Programmable blocks (except DDS)
 * Jump Drives
 * Warheads
+* Medical Rooms
+* Survival Kits
 
 Remove/Replace:
 * Large Reactors
