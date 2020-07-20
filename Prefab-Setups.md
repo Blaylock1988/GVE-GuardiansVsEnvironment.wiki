@@ -31,4 +31,3 @@ MES and RAI are not able to change these states.
 
 
 
-Follow Guidelines found on Meridius's GIST NPC Setup: https://gist.github.com/MeridiusIX/eeeec6ad92291a359db8e2e440fa2d3a#npc-grid-setup-guidelines-for-modular-encounters-spawner
