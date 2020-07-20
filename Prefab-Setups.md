@@ -31,7 +31,7 @@ MES and RAI will fill Uranium and ammunition according to their behaviors.
 MES and RAI are not able to change these states.
 
 ### 6. Name the grid before export
-Name grid with name to be used in `<Prefab SubtypeId="GVE-NPC [grid name here]">`
+Name grid with name to be used in `<Prefab SubtypeId="GVE-NPC ship name">`
 Use `GVE-NPC` for main mod NPCs
 
 ### 7. Check Meridius' guidelines
