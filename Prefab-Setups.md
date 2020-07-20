@@ -6,3 +6,14 @@ All prefabs must contain the following:
 |Beacon|NPC Beacon|
 
 If a prefab is to be used with Wave Spawner it must only have 1 Remote Control, and no other controllers
+
+Disable:
+* Screens/LCDs
+* Programmable blocks (except DDS)
+* Jump Drives
+
+Remove/Replace:
+* Large Reactors
+* Jump Drives
+
+Follow Guidelines found on Meridius's GIST NPC Setup: https://gist.github.com/MeridiusIX/eeeec6ad92291a359db8e2e440fa2d3a#npc-grid-setup-guidelines-for-modular-encounters-spawner
