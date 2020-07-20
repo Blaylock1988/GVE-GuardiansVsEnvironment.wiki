@@ -15,6 +15,7 @@
 * Warheads
 * Medical Rooms
 * Survival Kits
+* Projectors (and consoles)
 
 ### 3. Remove/Replace the following:
 * Large Reactors
