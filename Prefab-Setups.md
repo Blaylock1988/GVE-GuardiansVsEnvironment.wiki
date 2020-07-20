@@ -38,6 +38,6 @@
 
 ### 8. Export in offline mode
 
-### 7. Check Meridius' guidelines
+### 9. Check Meridius' guidelines
 * [NPC Setup guidelines here](https://gist.github.com/MeridiusIX/eeeec6ad92291a359db8e2e440fa2d3a#npc-grid-setup-guidelines-for-modular-encounters-spawner)
 
