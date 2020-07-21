@@ -13,10 +13,11 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=2075214431
 
 [Modular Encounters Spawner](https://steamcommunity.com/sharedfiles/filedetails/?id=1521905890)
 
-[Reavers (Updated Behavior)](https://steamcommunity.com/sharedfiles/filedetails/?id=525460808)
-
-
 ### Prefabs
+
+[Reavers (Updated Behavior)](https://steamcommunity.com/sharedfiles/filedetails/?id=525460808)
+Permission Granted by Meridius
+*Reavers have been modified to utilize my custom RAI behavior that attempts to match the original behavior as much as possible with some personal touches.*
 
 [[WDM] Cyclone Fighter Bomber](https://steamcommunity.com/sharedfiles/filedetails/?id=1922631812)
 Permission Granted by Lt.Starbound
