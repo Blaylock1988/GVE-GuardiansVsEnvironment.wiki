@@ -20,7 +20,7 @@
 ### 3. Remove/Replace the following:
 * Large Reactors
 * Jump Drives
-* Addtional Controllers (if to be used in Wave Spawner)
+* ~~Addtional Controllers (if to be used in Wave Spawner)~~
 
 *If a prefab is to be used with Wave Spawner it must only have 1 Remote Control, and no other controllers including cockpits, seats, control stations etc. This will ensure that the wave spawner logic considers the block defeated when its NPC Remote Control has been compromised.*
 
