@@ -1,4 +1,4 @@
-![GVE Fleet](https://imgur.com/9zbngbf)
+![GVE Fleet](https://i.imgur.com/9zbngbf.jpg)
 
 # Originals
 ## GVE-NPC Donnager
