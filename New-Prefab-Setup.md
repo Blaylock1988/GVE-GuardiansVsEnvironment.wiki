@@ -1,4 +1,4 @@
-# Creation
+# Setting up your prefab
 
 ## 1. ⚠ Limits:
 * Must adhere to all GV server rules
@@ -76,13 +76,13 @@
 * In atmosphere and gravity if applicable
 * If using DDS, test all turrets and missiles
 
-# Submission
+# Submitting your prefab
 
 ## GV Player submissions:
 * Take Blueprint
-* Upload to workshop
+* Upload to workshop (preferred)
 * Submit your blueprint here https://github.com/Blaylock1988/GVE-GuardiansVsEnvironment/issues/new
-* Alternatively, attach your blueprint to the request form
+* Alternatively, attach a zip with your blueprint to the request form
 
 ## Author prefab export:
 * Singleplayer Offline
