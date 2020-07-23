@@ -17,7 +17,7 @@
 * Survival Kits
 * Projectors (and consoles)
 
-### 3. Remove/Replace the following:
+### 3. *Recommended* Remove/Replace the following:
 * Large Reactors
 * Jump Drives
 * ~~Addtional Controllers (if to be used in Wave Spawner)~~
