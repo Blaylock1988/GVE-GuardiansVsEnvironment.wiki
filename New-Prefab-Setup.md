@@ -83,7 +83,7 @@
 ## GV Player submissions:
 * Take Blueprint
 * Upload to workshop (preferred)
-* Submit your blueprint here https://github.com/Blaylock1988/GVE-GuardiansVsEnvironment/issues/new
+* [Click this link to submit your blueprint](https://github.com/Blaylock1988/GVE-GuardiansVsEnvironment/issues/new?assignees=Blaylock1988&labels=New%2C+Prefab&template=player-blueprint-submission-form.md&title=Blueprint+Submission%3A+)
 * Alternatively, attach a zip with your blueprint to the request form
 
 ## Author prefab export:
