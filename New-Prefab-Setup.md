@@ -43,5 +43,5 @@ RivalAI is not compatible with any type of gravity or clang drive ship.
 
 ### 8. Export in offline mode
 
-*[NPC Setup guidelines here](https://gist.github.com/MeridiusIX/eeeec6ad92291a359db8e2e440fa2d3a#npc-grid-setup-guidelines-for-modular-encounters-spawner)*
+*[Meridius MES NPC Setup guidelines here for reference](https://gist.github.com/MeridiusIX/eeeec6ad92291a359db8e2e440fa2d3a#npc-grid-setup-guidelines-for-modular-encounters-spawner)*
 
