@@ -69,14 +69,18 @@
 * Use `GVE-NPC` prefix for main mod NPCs
 * Example name: `GVE-NPC Donnager` or `RVR-NPC Trans-U`
 
-## 12. Take Blueprint
-
-## 13. TEST propulsion in relevant environment
+## 12. TEST propulsion in relevant environment
 * In survival
 * In atmosphere and gravity if applicable
 * If using DDS, test all turrets and missiles
 
+## 13. Take Blueprint
+* Server member submissions send blueprint to Mike Dude, and do not do step 14.
+
 ## 14. Export in offline mode
+* Singleplayer Offline
+* F11 menu
+* Export clipboard to file
 
 *[Meridius MES NPC Setup guidelines here for reference](https://gist.github.com/MeridiusIX/eeeec6ad92291a359db8e2e440fa2d3a#npc-grid-setup-guidelines-for-modular-encounters-spawner)*
 
