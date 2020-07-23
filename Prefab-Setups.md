@@ -1,9 +1,14 @@
+### NOTICE: No Gravity Drives.
+RivalAI is not compatible with any type of gravity or clang drive ship.
+
 ### 1. All prefabs must contain the following:
 |Block|Name|Settings|
 |-----|----|----|
 |Antenna|NPC Antenna|Range: 15000m, Enable Broadcasting ✅, Show ship name 🟥|
 |Remote Control|NPC Remote Control|
 |Beacon|NPC Beacon| Toggle block `Off`|
+
+### 2. Remo
 
 ### 2. Disable the following:
 * All Beacons
