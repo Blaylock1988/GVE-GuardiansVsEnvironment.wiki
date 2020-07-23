@@ -1,4 +1,4 @@
-### ‼ No Gravity Drives ‼
+### ⚠ No Gravity Drives ⚠
 RivalAI is not compatible with any type of gravity or clang drive ship.
 
 ### 1. All prefabs must contain the following:
