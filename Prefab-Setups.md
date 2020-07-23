@@ -24,11 +24,12 @@
 
 *RAI target profiles now accept target filtering by RivalAI RC blocks*
 
-### 4. Empty all inventory except for loot
+### 4. Empty all inventory
 * MES and RAI will fill Uranium and ammunition according to their behaviors.
+* Loot cargo must be approved Mordith/FPC
 
 ### 5. Fill tanks and charge batteries
-* MES and RAI are not able to change these states.
+* MES and RAI are not able to change these states
 
 ### 6. Name the grid
 * Name grid with name to be used in `<Prefab SubtypeId="GVE-NPC ship name">`
