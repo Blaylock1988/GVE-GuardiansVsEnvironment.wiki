@@ -1,3 +1,5 @@
+# Creation
+
 ## 1. ⚠ Limits:
 * Must adhere to all GV server rules
 * No Gravity Drives (incompatible with RivalAI)
@@ -74,13 +76,15 @@
 * In atmosphere and gravity if applicable
 * If using DDS, test all turrets and missiles
 
-## 13. GV member submissions:
+# Submission
+
+## GV Player submissions:
 * Take Blueprint
 * Upload to workshop
 * Submit your blueprint here https://github.com/Blaylock1988/GVE-GuardiansVsEnvironment/issues/new
 * Alternatively, attach your blueprint to the request form
 
-## 14. Export in offline mode
+## Author prefab export:
 * Singleplayer Offline
 * F11 menu
 * Export clipboard to file
