@@ -78,19 +78,25 @@
 * In atmosphere and gravity if applicable
 * If using DDS, test all turrets and missiles
 
-# Submitting your prefab
+## 13. Make sure ships are not static/station
+* MES and RAI have a hard time making static grids a ship
 
-## GV Player submissions:
-* Take Blueprint
-* Upload to workshop (preferred)
-* [Click this link to submit your blueprint](https://github.com/Blaylock1988/GVE-GuardiansVsEnvironment/issues/new?assignees=Blaylock1988&labels=New%2C+Prefab&template=player-blueprint-submission-form.md&title=Blueprint+Submission%3A+)
-* Alternatively, attach a zip with your blueprint to the request form
+## 14. Take a blueprint
+* Congrats, your ship is set up
+* Continue to Submitting your prefab section below
 
-## Author prefab export:
+## 15. [Optional] Author prefab export:
 * Singleplayer Offline
 * F11 menu
 * Export clipboard to file
 * Do not send prefab files by themselves to Mike Dude, as they are difficult to paste into SE to examine
+
+# Submitting your prefab
+
+## GV Player submissions:
+1. Upload to workshop (preferred)
+2. [Click this link to submit your blueprint](https://github.com/Blaylock1988/GVE-GuardiansVsEnvironment/issues/new?assignees=Blaylock1988&labels=New%2C+Prefab&template=player-blueprint-submission-form.md&title=Blueprint+Submission%3A+)
+3. Alternatively, attach a zip with your blueprint to the request form
 
 *[Meridius MES NPC Setup guidelines here for reference](https://gist.github.com/MeridiusIX/eeeec6ad92291a359db8e2e440fa2d3a#npc-grid-setup-guidelines-for-modular-encounters-spawner)*
 
