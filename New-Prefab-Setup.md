@@ -11,7 +11,7 @@
 ## 2. All prefabs must contain the following:
 |Block|Name|Settings|
 |-----|----|----|
-|Antenna|NPC Antenna|Range: 15000m, Enable Broadcasting ✅, Show ship name 🟥|
+|Antenna|NPC Antenna|Range: 15000m, Enable Broadcasting ✅, Show ship name 🟥, HUD Text *BLANK*|
 |Remote Control|NPC Remote Control|
 |Beacon|NPC Beacon| Toggle block `Off`|
 
