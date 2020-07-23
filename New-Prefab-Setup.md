@@ -1,7 +1,7 @@
 # Setting up your prefab
 
 ## 1. ⚠ Limits:
-* Must adhere to all GV server rules
+* Must adhere to all GV server rules https://docs.google.com/document/d/1TrG3qAe3n7IOfJm_Y9TmF7fQv1TaUOOPz8BLv6KWSrc/edit?usp=sharing
 * No Gravity Drives (incompatible with RivalAI)
 * Minimal subgrids (except DDS)
 * Spaceships only (for now)
