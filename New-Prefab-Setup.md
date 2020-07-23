@@ -1,6 +1,8 @@
 ### 1. ⚠ Limits:
 * Must adhere to all GV server rules
 * No Gravity Drives (incompatible with RivalAI)
+* Minimal subgrids (except DDS)
+* Spaceships only (for now)
 
 ### 2. All prefabs must contain the following:
 |Block|Name|Settings|
