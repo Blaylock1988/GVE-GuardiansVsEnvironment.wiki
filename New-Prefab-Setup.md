@@ -74,13 +74,17 @@
 * In atmosphere and gravity if applicable
 * If using DDS, test all turrets and missiles
 
-## 13. Take Blueprint
-* Server member submissions send blueprint to Mike Dude, and do not do step 14.
+## 13. GV member submissions:
+* Take Blueprint
+* Upload to workshop
+* Submit your blueprint here https://github.com/Blaylock1988/GVE-GuardiansVsEnvironment/issues/new
+* Alternatively, attach your blueprint to the request form
 
 ## 14. Export in offline mode
 * Singleplayer Offline
 * F11 menu
 * Export clipboard to file
+* Do not send prefab files by themselves to Mike Dude, as they are difficult to paste into SE to examine
 
 *[Meridius MES NPC Setup guidelines here for reference](https://gist.github.com/MeridiusIX/eeeec6ad92291a359db8e2e440fa2d3a#npc-grid-setup-guidelines-for-modular-encounters-spawner)*
 
