@@ -5,6 +5,7 @@
 * No Gravity Drives (incompatible with RivalAI)
 * Minimal subgrids (except DDS)
 * Spaceships only (for now)
+* Original designs only that YOU own
 
 ## 2. All prefabs must contain the following:
 |Block|Name|Settings|
