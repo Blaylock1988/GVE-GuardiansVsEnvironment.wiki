@@ -8,8 +8,6 @@ RivalAI is not compatible with any type of gravity or clang drive ship.
 |Remote Control|NPC Remote Control|
 |Beacon|NPC Beacon| Toggle block `Off`|
 
-### 2. Remo
-
 ### 2. Disable the following:
 * All Beacons
 * Extra Antennas
