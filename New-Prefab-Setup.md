@@ -38,7 +38,7 @@
 * Components for printing additional missiles must be pre-loaded
 * Only include enough components for a few missile salvos and no more
 
-### 6. [Optional] Warheads:
+## 6. [Optional] Warheads:
 * Max 8 warheads for self-destruct on RAI RC compromised (only recommended for large ships)
 
 ## 7. Disable the following:
