@@ -32,7 +32,8 @@
 
 ### 6. Name the grid
 * Name grid with name to be used in `<Prefab SubtypeId="GVE-NPC ship name">`
-* Use `GVE-NPC` for main mod NPCs
+* Use `GVE-NPC` prefix for main mod NPCs
+* Example name: `GVE-NPC Donnager` or `RVR-NPC Trans-U`
 
 ### 7. Take Blueprint
 
