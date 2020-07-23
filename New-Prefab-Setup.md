@@ -59,6 +59,7 @@
 ### 11. TEST propulsion in relevant environment
 * In survival
 * In atmosphere and gravity if applicable
+* If using DDS, test all turrets and missiles
 
 ### 11. Export in offline mode
 
