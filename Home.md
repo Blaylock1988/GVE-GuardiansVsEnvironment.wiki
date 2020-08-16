@@ -16,7 +16,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=2075214431
 ### Prefabs
 
 [Reavers (Updated Behavior)](https://steamcommunity.com/sharedfiles/filedetails/?id=525460808)
-Permission Granted by Meridius
+Permission Granted by Meridius_IX / Lucas
 > Reavers have been modified to utilize my custom RAI behavior that attempts to match the original behavior as much as possible with some personal touches.
 
 [[WDM] Cyclone Fighter Bomber](https://steamcommunity.com/sharedfiles/filedetails/?id=1922631812)
@@ -24,9 +24,6 @@ Permission Granted by Lt.Starbound
 
 [(ACI) Wildfire Heavy Fighter (HF)](https://steamcommunity.com/sharedfiles/filedetails/?id=953506359)
 Permission requested from Author
-
-[Reavers (Updated Behavior)](https://steamcommunity.com/sharedfiles/filedetails/?id=525460808)
-Premission Granted by Meridius_IX / Lucas
 
 [D-29 Eclipse, Vanilla light frigate.](https://steamcommunity.com/sharedfiles/filedetails/?id=1989946459&tscn=1591533661) Permission Granted by TRAV.
 
