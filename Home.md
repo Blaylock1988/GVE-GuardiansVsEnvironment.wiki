@@ -35,3 +35,6 @@ Permission Granted by Adyne
 
 [T.N.F. Light Assault Drone 'Impaler' Mk.I](https://steamcommunity.com/sharedfiles/filedetails/?id=2108966268)
 Permission Granted by Malmhrid
+
+[[SIM] Echo Trade Station [TS]](https://steamcommunity.com/sharedfiles/filedetails/?id=1902064980)
+Permission Granted by 5URG3
