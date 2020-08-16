@@ -35,3 +35,6 @@ Permission Granted by Malmhrid
 
 [[SIM] Echo Trade Station [TS]](https://steamcommunity.com/sharedfiles/filedetails/?id=1902064980)
 Permission Granted by 5URG3
+
+[Locus - Trading Station](https://steamcommunity.com/sharedfiles/filedetails/?id=1892394385&tscn=1597569047)
+Permission Granted by EX1
