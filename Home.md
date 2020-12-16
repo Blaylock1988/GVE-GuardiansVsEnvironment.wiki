@@ -1,7 +1,7 @@
 # GVE-GuardiansVsEnvironment
 GV+ MES-RivalAI Encounters Mod
 
-https://steamcommunity.com/sharedfiles/filedetails/?id=2075214431
+[GVE Steam Workshop Page](https://steamcommunity.com/sharedfiles/filedetails/?id=2075214431)
 
 [MES Wiki](https://github.com/MeridiusIX/ModularEncountersSpawner/wiki)
 
