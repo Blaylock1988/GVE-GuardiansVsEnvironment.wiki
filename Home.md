@@ -17,6 +17,9 @@ GV+ MES-RivalAI Encounters Mod
 
 ### Prefabs
 
+[St4rmfront Birfield Trade Station](https://steamcommunity.com/sharedfiles/filedetails/?id=1871577774)
+Permission Granted by Sandst4rm
+
 [Reavers (Updated Behavior)](https://steamcommunity.com/sharedfiles/filedetails/?id=525460808)
 Permission Granted by Meridius_IX / Lucas
 > Reavers have been modified to utilize my custom RAI behavior that attempts to match the original behavior as much as possible with some personal touches.
