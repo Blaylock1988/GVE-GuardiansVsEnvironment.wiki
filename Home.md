@@ -15,6 +15,8 @@ GV+ MES-RivalAI Encounters Mod
 
 [Modular Encounters Spawner](https://steamcommunity.com/sharedfiles/filedetails/?id=1521905890)
 
+[Wasteland Encounters](https://steamcommunity.com/sharedfiles/filedetails/?id=2345298530)
+
 ### Prefabs
 
 [St4rmfront Birfield Trade Station](https://steamcommunity.com/sharedfiles/filedetails/?id=1871577774)
