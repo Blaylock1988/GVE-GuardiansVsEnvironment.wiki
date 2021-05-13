@@ -15,7 +15,7 @@ GV+ MES-RivalAI Encounters Mod
 
 [Modular Encounters Spawner](https://steamcommunity.com/sharedfiles/filedetails/?id=1521905890)
 
-[Wasteland Encounters](https://steamcommunity.com/sharedfiles/filedetails/?id=2345298530)
+
 
 ### Prefabs
 
@@ -48,3 +48,6 @@ Permission Granted by EX1
 
 [Seeker - Combat Drone](https://steamcommunity.com/sharedfiles/filedetails/?id=2483433069&tscn=1620922054)
 Permission Granted by [Omega]
+
+[Wasteland Encounters - All prefabs](https://steamcommunity.com/sharedfiles/filedetails/?id=2345298530)
+Permission granted by Kbb and VOID
