@@ -45,3 +45,6 @@ Permission Granted by 5URG3
 
 [Locus - Trading Station](https://steamcommunity.com/sharedfiles/filedetails/?id=1892394385&tscn=1597569047)
 Permission Granted by EX1
+
+[Seeker - Combat Drone](https://steamcommunity.com/sharedfiles/filedetails/?id=2483433069&tscn=1620922054)
+Permission Granted by [Omega]
