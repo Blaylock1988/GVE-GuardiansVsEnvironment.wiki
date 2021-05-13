@@ -50,4 +50,4 @@ Permission Granted by EX1
 Permission Granted by [Omega]
 
 [Wasteland Encounters - All prefabs](https://steamcommunity.com/sharedfiles/filedetails/?id=2345298530)
-Permission granted by Kbb and VOID
+Permission granted by Kobb and VOID
